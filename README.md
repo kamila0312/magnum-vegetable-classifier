@@ -18,6 +18,8 @@
 └── report.pdf                      # отчёт
 ```
 
+Если GitHub не показывает ноутбук, его можно скачать или открыть через [Colab](https://colab.research.google.com/github/kamila0312/magnum-vegetable-classifier/blob/main/notebooks/magnum-cv-test-task.ipynb). Выводы ячеек сохранены в файле.
+
 ## Стек
 Python, PyTorch, torchvision (ResNet18), Pillow, numpy. В ноутбуке дополнительно pandas, scikit-learn, matplotlib, imagehash, pytorch-grad-cam.
 
