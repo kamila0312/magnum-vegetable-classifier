@@ -39,8 +39,8 @@ pip install torch==2.11.0 torchvision==0.26.0 Pillow==13.0.0 numpy==2.1.3
 
 ## Установка и запуск predict.py
 ```bash
-git clone <ссылка на репозиторий>
-cd <папка репозитория>
+git clone <[ссылка на репозиторий](https://github.com/kamila0312/magnum-vegetable-classifier)>
+cd <magnum-vegetable-classifier>
 pip install -r requirements.txt
 python predict.py --input путь/к/папке_с_фото --output preds.csv
 ```
